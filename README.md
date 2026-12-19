@@ -8,7 +8,7 @@ A snow leopard Slack bot made for Hack Club Advent Mission 4
 
 ## Demo
 
-You can test the bot in #marzipan-haters on the Hack Club Slack
+You can test the bot in #marzipan-haters on the Hack Club Slack in [https://hackclub.enterprise.slack.com/archives/C0CTXDVFMLK]
 
 ## Built with
 - Typescript and node.js
